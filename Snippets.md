@@ -1626,6 +1626,10 @@
 ```markdown
 ![Brave](https://img.shields.io/badge/Brave-FB542B?style=for-the-badge&logo=Brave&logoColor=FFFFFF)
 ```
+## ![Brave Origin](https://img.shields.io/badge/Brave%20Origin-000000?style=for-the-badge&logo=Brave+Origin&logoColor=FFFFFF)
+```markdown
+![Brave Origin](https://img.shields.io/badge/Brave%20Origin-000000?style=for-the-badge&logo=Brave+Origin&logoColor=FFFFFF)
+```
 ## ![Breaker](https://img.shields.io/badge/Breaker-003DAD?style=for-the-badge&logo=Breaker&logoColor=FFFFFF)
 ```markdown
 ![Breaker](https://img.shields.io/badge/Breaker-003DAD?style=for-the-badge&logo=Breaker&logoColor=FFFFFF)
