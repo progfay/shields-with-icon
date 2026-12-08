@@ -11870,9 +11870,9 @@
 ```markdown
 ![Tata](https://img.shields.io/badge/Tata-486AAE?style=for-the-badge&logo=Tata&logoColor=FFFFFF)
 ```
-## ![Tata Consultancy Services](https://img.shields.io/badge/Tata%20Consultancy%20Services-EE3984?style=for-the-badge&logo=Tata+Consultancy+Services&logoColor=FFFFFF)
+## ![Tata Consultancy Services](https://img.shields.io/badge/Tata%20Consultancy%20Services-000000?style=for-the-badge&logo=Tata+Consultancy+Services&logoColor=FFFFFF)
 ```markdown
-![Tata Consultancy Services](https://img.shields.io/badge/Tata%20Consultancy%20Services-EE3984?style=for-the-badge&logo=Tata+Consultancy+Services&logoColor=FFFFFF)
+![Tata Consultancy Services](https://img.shields.io/badge/Tata%20Consultancy%20Services-000000?style=for-the-badge&logo=Tata+Consultancy+Services&logoColor=FFFFFF)
 ```
 ## ![Tauri](https://img.shields.io/badge/Tauri-222222?style=for-the-badge&logo=Tauri&logoColor=24C8D8)
 ```markdown
