@@ -598,9 +598,9 @@
 ```markdown
 ![Anytype](https://img.shields.io/badge/Anytype-FF6A7B?style=for-the-badge&logo=Anytype&logoColor=FFFFFF)
 ```
-## ![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=Apache&logoColor=FFFFFF)
+## ![Apache](https://img.shields.io/badge/Apache-7C297D?style=for-the-badge&logo=Apache&logoColor=FFFFFF)
 ```markdown
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=Apache&logoColor=FFFFFF)
+![Apache](https://img.shields.io/badge/Apache-7C297D?style=for-the-badge&logo=Apache&logoColor=FFFFFF)
 ```
 ## ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache+Airflow&logoColor=FFFFFF)
 ```markdown
