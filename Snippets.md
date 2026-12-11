@@ -12506,6 +12506,10 @@
 ```markdown
 ![Turbo](https://img.shields.io/badge/Turbo-222222?style=for-the-badge&logo=Turbo&logoColor=5CD8E5)
 ```
+## ![Turbopack](https://img.shields.io/badge/Turbopack-FF1E56?style=for-the-badge&logo=Turbopack&logoColor=FFFFFF)
+```markdown
+![Turbopack](https://img.shields.io/badge/Turbopack-FF1E56?style=for-the-badge&logo=Turbopack&logoColor=FFFFFF)
+```
 ## ![Turborepo](https://img.shields.io/badge/Turborepo-FF1E56?style=for-the-badge&logo=Turborepo&logoColor=FFFFFF)
 ```markdown
 ![Turborepo](https://img.shields.io/badge/Turborepo-FF1E56?style=for-the-badge&logo=Turborepo&logoColor=FFFFFF)
