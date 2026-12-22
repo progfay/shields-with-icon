@@ -9826,9 +9826,9 @@
 ```markdown
 ![Qwant](https://img.shields.io/badge/Qwant-282B2F?style=for-the-badge&logo=Qwant&logoColor=FFFFFF)
 ```
-## ![QWen](https://img.shields.io/badge/QWen-6950EF?style=for-the-badge&logo=QWen&logoColor=FFFFFF)
+## ![QWen](https://img.shields.io/badge/QWen-082DFF?style=for-the-badge&logo=QWen&logoColor=FFFFFF)
 ```markdown
-![QWen](https://img.shields.io/badge/QWen-6950EF?style=for-the-badge&logo=QWen&logoColor=FFFFFF)
+![QWen](https://img.shields.io/badge/QWen-082DFF?style=for-the-badge&logo=QWen&logoColor=FFFFFF)
 ```
 ## ![Qwik](https://img.shields.io/badge/Qwik-AC7EF4?style=for-the-badge&logo=Qwik&logoColor=FFFFFF)
 ```markdown
