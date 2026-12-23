@@ -2942,9 +2942,9 @@
 ```markdown
 ![DeepCool](https://img.shields.io/badge/DeepCool-068584?style=for-the-badge&logo=DeepCool&logoColor=FFFFFF)
 ```
-## ![Deepgram](https://img.shields.io/badge/Deepgram-222222?style=for-the-badge&logo=Deepgram&logoColor=13EF93)
+## ![Deepgram](https://img.shields.io/badge/Deepgram-E042FF?style=for-the-badge&logo=Deepgram&logoColor=FFFFFF)
 ```markdown
-![Deepgram](https://img.shields.io/badge/Deepgram-222222?style=for-the-badge&logo=Deepgram&logoColor=13EF93)
+![Deepgram](https://img.shields.io/badge/Deepgram-E042FF?style=for-the-badge&logo=Deepgram&logoColor=FFFFFF)
 ```
 ## ![deepin](https://img.shields.io/badge/deepin-007CFF?style=for-the-badge&logo=deepin&logoColor=FFFFFF)
 ```markdown
@@ -10929,6 +10929,10 @@
 ## ![Simple Icons CDN](https://img.shields.io/badge/Simple%20Icons%20CDN-111111?style=for-the-badge&logo=Simple+Icons+CDN&logoColor=FFFFFF)
 ```markdown
 ![Simple Icons CDN](https://img.shields.io/badge/Simple%20Icons%20CDN-111111?style=for-the-badge&logo=Simple+Icons+CDN&logoColor=FFFFFF)
+```
+## ![Simple Icons Standard](https://img.shields.io/badge/Simple%20Icons%20Standard-141517?style=for-the-badge&logo=Simple+Icons+Standard&logoColor=FFFFFF)
+```markdown
+![Simple Icons Standard](https://img.shields.io/badge/Simple%20Icons%20Standard-141517?style=for-the-badge&logo=Simple+Icons+Standard&logoColor=FFFFFF)
 ```
 ## ![SimpleLocalize](https://img.shields.io/badge/SimpleLocalize-222B33?style=for-the-badge&logo=SimpleLocalize&logoColor=FFFFFF)
 ```markdown
