@@ -10958,6 +10958,10 @@
 ```markdown
 ![Singapore Airlines](https://img.shields.io/badge/Singapore%20Airlines-222222?style=for-the-badge&logo=Singapore+Airlines&logoColor=F99F1C)
 ```
+## ![Singlepath](https://img.shields.io/badge/Singlepath-315BFF?style=for-the-badge&logo=Singlepath&logoColor=FFFFFF)
+```markdown
+![Singlepath](https://img.shields.io/badge/Singlepath-315BFF?style=for-the-badge&logo=Singlepath&logoColor=FFFFFF)
+```
 ## ![SingleStore](https://img.shields.io/badge/SingleStore-AA00FF?style=for-the-badge&logo=SingleStore&logoColor=FFFFFF)
 ```markdown
 ![SingleStore](https://img.shields.io/badge/SingleStore-AA00FF?style=for-the-badge&logo=SingleStore&logoColor=FFFFFF)
